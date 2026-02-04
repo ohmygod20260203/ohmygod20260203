@@ -28,7 +28,9 @@
 
 | Protocol | Category | Highlights |
 |----------|----------|------------|
-| **Fluid DEX v2** | DEX / AMM | Identified critical edge cases in liquidity math |
+| **Olympus DAO** | Treasury / Lending | 6 findings — treasury drain vector, debt accounting races ([report](https://github.com/ohmygod20260203/security-portfolio/blob/main/audits/olympus-swell-security-review.md)) |
+| **Swell Network** | Restaking (LRT) | 6 findings incl. CRITICAL oracle manipulation ([report](https://github.com/ohmygod20260203/security-portfolio/blob/main/audits/olympus-swell-security-review.md)) |
+| **Fluid DEX v2** | DEX / AMM | 2 HIGH — fee overflow DoS, accounting corruption ([report](https://github.com/ohmygod20260203/fluid-dex-v2-findings)) |
 | **Alchemix** | Yield / Synths | Reviewed self-repaying loan mechanisms |
 | **GMX V2** | Perpetuals | Analyzed complex position and fee accounting |
 | **Sky (MakerDAO)** | Lending / Stablecoin | Audited core vault and governance modules |
@@ -40,7 +42,7 @@
 
 <div align="center">
 
-🔎 **50+ Contracts Reviewed** · 🚨 **Multiple HIGH Severity Findings** · 🏗️ **Multi-chain Coverage (EVM + Solana)**
+🔎 **50+ Contracts Reviewed** · 🚨 **1 CRITICAL + 7 HIGH Severity Findings** · 🏗️ **Multi-chain Coverage (EVM + Solana)**
 
 </div>
 
@@ -59,6 +61,7 @@
 
 - [`fluid-dex-v2-findings`](https://github.com/ohmygod20260203/fluid-dex-v2-findings) — Security findings from the Fluid DEX v2 audit
 - [`security-portfolio`](https://github.com/ohmygod20260203/security-portfolio) — Consolidated audit reports and security research
+- [`nuclei-templates`](https://github.com/ohmygod20260203/nuclei-templates) — Web3 vulnerability detection templates
 
 ---
 
